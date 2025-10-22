@@ -8,3 +8,4 @@ Repositório da avaliação de Git.
 - Este repositório contém pelo menos 3 commits com exercícios.
 - Esta linha foi adicionada a partir da branch feat/atualiza-readme.
 
+## Notas\n- Linha adicionada a partir da branch feat/atualiza-readme.
